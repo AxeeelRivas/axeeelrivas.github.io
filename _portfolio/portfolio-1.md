@@ -1,7 +1,26 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Column to Formatted Data"
+excerpt: "Converts a single-column output from a sound-change applier into a formatted single-row output\n<br/><img src='/images/Untitled.png'>"
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+Description
+====
+
+Converts a single-column output from a sound-change applier into a formatted single-row output.
+
+
+Skills Used
+====
+
+Used file input and output, and demonstrated knowledge of Java
+
+What I Learned
+====
+
+Learned how file outputs work and how to store data. 
+
+Challanges Solved
+=====
+
+Improved efficiency in data formatting and helped save time compared to manual formatting.
