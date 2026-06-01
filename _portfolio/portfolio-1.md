@@ -24,3 +24,8 @@ Challanges Solved
 =====
 
 Improved efficiency in data formatting and helped save time compared to manual formatting.
+
+<br/><img src='/images/Untitled.png'>
+<br/><img src='/images/p1-i1.png'>
+<br/><img src='/images/p1-i2.png'>
+<br/><img src='/images/p1-i3.png'>
